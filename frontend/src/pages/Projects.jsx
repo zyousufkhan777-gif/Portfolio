@@ -54,7 +54,7 @@ const projects = [
       "Cloudinary",
     ],
     github: "YOUR_GITHUB_REPOSITORY_URL",
-    demo: "https://deniza-restaurant.vercel.app/",
+    demo: "https://deniza-restaurant-oact.vercel.app/",
   },
 
   {
